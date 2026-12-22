@@ -1,0 +1,33 @@
+{
+  "objective": {
+    "wood": 30,
+    "stone": 15
+  },
+  "start_stock": {
+    "wood": 16,
+    "stone": 8
+  },
+  "winner_bonus": {
+    "wood": 10,
+    "stone": 5
+  },
+  "start_roster": {
+    "gatherer": 2
+  },
+  "forest_size": [
+    2400,
+    1600
+  ],
+  "wolves": 7,
+  "ai_difficulty": "normal",
+  "war_speed": 1.0,
+  "fullscreen": true,
+  "sound": true,
+  "seed": null,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "language": "uk",
+  "volume": 0.7
+}
